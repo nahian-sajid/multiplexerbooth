@@ -1,0 +1,2 @@
+interface-name-style=style_regex:[a-z_0-9]+(_interface)
+constraint-name-style=style_regex:(c_)+[a-z_0-9]
